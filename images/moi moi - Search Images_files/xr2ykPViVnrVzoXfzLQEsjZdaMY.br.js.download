@@ -1,0 +1,1 @@
+var IrpDarkActions;!function(r){var t="irpDarkActions";function n(){if("u">typeof SvCtrlV2&&SvCtrlV2.hoverContainerSub){var r=_d.querySelector(".dg_b.".concat(t," .").concat(SvCtrlV2.CurrentElementCN));SvCtrlV2.hoverContainerSub.classList.toggle(t,!!r)}}sj_evt.bind("onControlAppended",n),n()}(IrpDarkActions||(IrpDarkActions={}));
